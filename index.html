@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Method using array function</title>
+</head>
+<body>
+   <h2 style="color: darkblue;font-family: sans-serif;text-align: center;font-size: 40px;font-weight: bolder;">Method using array function</h2> 
+   <p style="color: darkorange;font-family: sans-serif;text-align: left;font-size: 40px;font-weight: bolder">We are learning about array methods in JavaScript.</p>
+   <p id="myjoin" style="color: darkred;font-family: sans-serif;text-align: left;font-size: 40px;font-weight: bolder"></p>
+   <p id="myfirstpop" style="color: darkgreen;font-family: sans-serif;text-align: left;font-size: 40px;font-weight: bolder"></p>
+   <p id="secondpop" style="color: darkviolet;font-family: sans-serif;text-align: left;font-size: 40px;font-weight: bolder"></p>
+   <script>
+    var fruits = ["Banana", "Orange", "Apple", "Mango", "Pineapple"];
+    document.getElementById("myjoin").innerHTML = fruits.join(" * ");
+    document.getElementById("myfirstpop").innerHTML =fruits ;fruits.pop();
+    document.getElementById("secondpop").innerHTML = fruits;
+   </script>
+</body>
+</html>
